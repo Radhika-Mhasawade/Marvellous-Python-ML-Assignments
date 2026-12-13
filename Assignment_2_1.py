@@ -5,7 +5,7 @@ print("Entered value is : ",a)
 
 #Program to print type
 
-print("Type of entered value is : ",type(a))
+print("Data type of entered value is : ",type(a))
 
 #Program to print memory address
 
